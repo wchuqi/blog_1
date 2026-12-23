@@ -1,3 +1,15 @@
+# 依赖与构建产物
+node_modules/
+dist/
+.vite/
+
+# KN 的本地数据（索引、设置、回收站），不进版本库
+.kn/
+
+# 本地环境文件
+.env
+.env.*
+
 # Compiled class file
 *.class
 
