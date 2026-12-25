@@ -1,0 +1,37 @@
+windows桌面美化软件：
+
+<https://linux.do/t/topic/3424093/202>
+
+下载：<https://github.com/perfree/deskglaze/releases/latest>
+
+源码：<https://github.com/perfree/deskglaze>
+
+插件仓库：<https://github.com/perfree/deskglaze-plugins>
+
+<br />
+
+<br />
+
+winc替代了我之前的vscode  -> 更轻、更快、更顺手的桌面编辑器。
+
+<https://github.com/DEEIX-AI/Winc/blob/dev/README.zh-CN.md>
+
+<https://winc.si/zh-cn/downloads/>
+
+<br />
+
+arke替代了win的文件资源管理器  -> **永远不卡的 Windows 文件管理器**
+
+<https://github.com/Koimsurai/Arke/blob/main/README.zh-CN.md>
+
+<br />
+
+<br />
+
+argus替代了进程管理器  -> *开源的Windows 任务管理器*
+
+<https://github.com/Ray-lea/Argus>
+
+<https://argustask.com/>
+
+<br />
