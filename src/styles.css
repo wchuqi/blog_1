@@ -33,6 +33,13 @@
   --hl-tag: #0b6b4f;
   --hl-punct: #2f4034;
 
+  /* 正文荧光笔（KN 高亮笔）：与 KN 的 --kn-hl-* 同色系 */
+  --mark-yellow: rgba(255, 205, 64, 0.62);
+  --mark-red: rgba(255, 110, 100, 0.45);
+  --mark-blue: rgba(90, 175, 250, 0.45);
+  --mark-green: rgba(90, 200, 110, 0.42);
+  --mark-purple: rgba(190, 110, 220, 0.38);
+
   --maxw: 780px;
   --maxw-wide: 1080px;
   --font: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Helvetica Neue',
@@ -75,6 +82,12 @@
   --hl-attr: #ffcb6b;
   --hl-tag: #7ee787;
   --hl-punct: #c9d1d9;
+
+  --mark-yellow: rgba(255, 205, 64, 0.32);
+  --mark-red: rgba(255, 110, 100, 0.34);
+  --mark-blue: rgba(90, 175, 250, 0.34);
+  --mark-green: rgba(90, 200, 110, 0.32);
+  --mark-purple: rgba(190, 110, 220, 0.36);
 }
 
 *,
@@ -827,6 +840,35 @@ input {
 .markdown-body strong {
   color: var(--text);
   font-weight: 650;
+}
+
+/* 正文荧光笔：KN 里用颜色圆点涂的 <mark class="kn-hl-*">，和 KN 里同一个观感 */
+.markdown-body mark.kn-hl {
+  padding: 0.06em 0.18em;
+  border-radius: 4px;
+  color: inherit;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.markdown-body mark.kn-hl.kn-hl-yellow {
+  background-color: var(--mark-yellow);
+}
+
+.markdown-body mark.kn-hl.kn-hl-red {
+  background-color: var(--mark-red);
+}
+
+.markdown-body mark.kn-hl.kn-hl-blue {
+  background-color: var(--mark-blue);
+}
+
+.markdown-body mark.kn-hl.kn-hl-green {
+  background-color: var(--mark-green);
+}
+
+.markdown-body mark.kn-hl.kn-hl-purple {
+  background-color: var(--mark-purple);
 }
 
 .markdown-body blockquote {
