@@ -35,3 +35,12 @@ argus替代了进程管理器  -> *开源的Windows 任务管理器*
 <https://argustask.com/>
 
 <br />
+
+抖音 · 红果 · TikTok · B站 · YouTube · 人人视频 · TVBox
+一个原生桌面客户端搞定
+
+<https://mydouyin.pages.dev/>
+
+<https://github.com/margbug01/MyDouyin>
+
+<br />
