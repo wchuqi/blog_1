@@ -44,3 +44,15 @@ argus替代了进程管理器  -> *开源的Windows 任务管理器*
 <https://github.com/margbug01/MyDouyin>
 
 <br />
+
+饭太硬
+
+<https://www.xn--sss604efuw.net/>
+
+<http://www.饭太硬.cc/tv>
+
+<br />
+
+生图网站
+
+<https://ai01.teleapi.top/draw/>
